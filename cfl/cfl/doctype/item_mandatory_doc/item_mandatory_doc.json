@@ -1,0 +1,44 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-11-03 10:27:03.576057",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cert_brief",
+  "expiry_date",
+  "doc_attach"
+ ],
+ "fields": [
+  {
+   "fieldname": "cert_brief",
+   "fieldtype": "Link",
+   "label": "Cert Brief",
+   "options": "Mandatory Document"
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiry Date"
+  },
+  {
+   "fieldname": "doc_attach",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Doc Attach"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-03-06 05:08:33.001458",
+ "modified_by": "Administrator",
+ "module": "CFL",
+ "name": "Item Mandatory Doc",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

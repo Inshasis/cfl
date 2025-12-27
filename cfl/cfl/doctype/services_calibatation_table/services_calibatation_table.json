@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-12-08 14:14:49.617919",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item",
+  "item_name",
+  "before_sensor_value",
+  "after_sensor_value",
+  "referance_value",
+  "section_break_edonj",
+  "attach1",
+  "column_break_jrx21",
+  "attach2"
+ ],
+ "fields": [
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "before_sensor_value",
+   "fieldtype": "Data",
+   "label": "Before Sensor Value"
+  },
+  {
+   "fieldname": "after_sensor_value",
+   "fieldtype": "Data",
+   "label": "After Sensor Value"
+  },
+  {
+   "fieldname": "referance_value",
+   "fieldtype": "Data",
+   "label": "Referance Value"
+  },
+  {
+   "fetch_from": "item.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Item Name"
+  },
+  {
+   "fieldname": "section_break_edonj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "attach1",
+   "fieldtype": "Attach Image",
+   "label": "Attach1"
+  },
+  {
+   "fieldname": "column_break_jrx21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attach2",
+   "fieldtype": "Attach Image",
+   "label": "Attach2"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-12-17 23:08:13.068343",
+ "modified_by": "Administrator",
+ "module": "CFL",
+ "name": "Services Calibatation Table",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

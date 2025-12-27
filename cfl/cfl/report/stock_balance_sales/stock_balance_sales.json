@@ -1,0 +1,31 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2025-01-24 11:19:56.530970",
+ "disable_prepared_report": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{\"columns\":[{\"fieldname\":\"item_code\",\"fieldtype\":\"Link\",\"label\":\"Item\",\"options\":\"Item\",\"width\":100,\"id\":\"item_code\",\"name\":\"Item\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"item_name\",\"label\":\"Item Name\",\"width\":150,\"id\":\"item_name\",\"name\":\"Item Name\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"item_group\",\"fieldtype\":\"Link\",\"label\":\"Item Group\",\"options\":\"Item Group\",\"width\":100,\"id\":\"item_group\",\"name\":\"Item Group\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"warehouse\",\"fieldtype\":\"Link\",\"label\":\"Warehouse\",\"options\":\"Warehouse\",\"width\":100,\"id\":\"warehouse\",\"name\":\"Warehouse\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"stock_uom\",\"fieldtype\":\"Link\",\"label\":\"Stock UOM\",\"options\":\"UOM\",\"width\":90,\"id\":\"stock_uom\",\"name\":\"Stock UOM\",\"editable\":false,\"compareValue\":null},{\"convertible\":\"qty\",\"fieldname\":\"bal_qty\",\"fieldtype\":\"Float\",\"label\":\"Balance Qty\",\"width\":100,\"id\":\"bal_qty\",\"name\":\"Balance Qty\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"bal_val\",\"fieldtype\":\"Currency\",\"label\":\"Balance Value\",\"options\":\"Company:company:default_currency\",\"width\":100,\"id\":\"bal_val\",\"name\":\"Balance Value\",\"editable\":false,\"compareValue\":null},{\"convertible\":\"qty\",\"fieldname\":\"opening_qty\",\"fieldtype\":\"Float\",\"label\":\"Opening Qty\",\"width\":100,\"id\":\"opening_qty\",\"name\":\"Opening Qty\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"opening_val\",\"fieldtype\":\"Currency\",\"label\":\"Opening Value\",\"options\":\"Company:company:default_currency\",\"width\":110,\"id\":\"opening_val\",\"name\":\"Opening Value\",\"editable\":false,\"compareValue\":null},{\"convertible\":\"qty\",\"fieldname\":\"in_qty\",\"fieldtype\":\"Float\",\"label\":\"In Qty\",\"width\":80,\"id\":\"in_qty\",\"name\":\"In Qty\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"in_val\",\"fieldtype\":\"Float\",\"label\":\"In Value\",\"width\":80,\"id\":\"in_val\",\"name\":\"In Value\",\"editable\":false,\"compareValue\":null},{\"convertible\":\"qty\",\"fieldname\":\"out_qty\",\"fieldtype\":\"Float\",\"label\":\"Out Qty\",\"width\":80,\"id\":\"out_qty\",\"name\":\"Out Qty\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"out_val\",\"fieldtype\":\"Float\",\"label\":\"Out Value\",\"width\":80,\"id\":\"out_val\",\"name\":\"Out Value\",\"editable\":false,\"compareValue\":null},{\"convertible\":\"rate\",\"fieldname\":\"val_rate\",\"fieldtype\":\"Currency\",\"label\":\"Valuation Rate\",\"options\":\"Company:company:default_currency\",\"width\":90,\"id\":\"val_rate\",\"name\":\"Valuation Rate\",\"editable\":false,\"compareValue\":null},{\"fieldname\":\"company\",\"fieldtype\":\"Link\",\"label\":\"Company\",\"options\":\"Company\",\"width\":100,\"id\":\"company\",\"name\":\"Company\",\"editable\":false,\"compareValue\":null}],\"filters\":{\"company\":\"Chemistry for Life\",\"from_date\":\"2024-12-24\",\"to_date\":\"2025-01-24\",\"item_code\":\"CFL01-7407\",\"valuation_field_type\":\"Currency\"}}",
+ "modified": "2025-07-14 13:41:54.487360",
+ "modified_by": "Administrator",
+ "module": "CFL",
+ "name": "Stock Balance sales",
+ "owner": "w.wijisiri@chemistry-for-life.com",
+ "prepared_report": 0,
+ "ref_doctype": "Stock Ledger Entry",
+ "reference_report": "Stock Balance",
+ "report_name": "Stock Balance sales",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Stock User"
+  },
+  {
+   "role": "Accounts Manager"
+  }
+ ]
+}

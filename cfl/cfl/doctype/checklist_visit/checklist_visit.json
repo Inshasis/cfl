@@ -1,0 +1,71 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-12-08 07:31:53.503907",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item",
+  "item_name",
+  "checked",
+  "cleaned",
+  "remark",
+  "attach1",
+  "attach2"
+ ],
+ "fields": [
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "default": "0",
+   "fieldname": "checked",
+   "fieldtype": "Check",
+   "label": "Checked"
+  },
+  {
+   "default": "0",
+   "fieldname": "cleaned",
+   "fieldtype": "Check",
+   "label": "Cleaned"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Text Editor",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "attach1",
+   "fieldtype": "Attach",
+   "label": "Attach1"
+  },
+  {
+   "fieldname": "attach2",
+   "fieldtype": "Attach",
+   "label": "Attach2"
+  },
+  {
+   "fetch_from": "item.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Item Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-12-09 11:40:55.875997",
+ "modified_by": "Administrator",
+ "module": "CFL",
+ "name": "CheckList Visit",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

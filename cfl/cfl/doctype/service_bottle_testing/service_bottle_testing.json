@@ -1,0 +1,44 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-12-08 14:31:07.398362",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "bottle_no",
+  "bottle_volum",
+  "sample_volum"
+ ],
+ "fields": [
+  {
+   "fieldname": "bottle_no",
+   "fieldtype": "Select",
+   "label": "Bottle No",
+   "options": "\nBTL1\nBTL2\nBTL3\nBTL4\nBTL5\nBTL6\nBTL7\nBTL8\nBTL9\nBTL10"
+  },
+  {
+   "fieldname": "bottle_volum",
+   "fieldtype": "Data",
+   "label": "Bottle Volum"
+  },
+  {
+   "fieldname": "sample_volum",
+   "fieldtype": "Data",
+   "label": "Sample Volum"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-12-17 22:58:52.583078",
+ "modified_by": "Administrator",
+ "module": "CFL",
+ "name": "Service Bottle Testing",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
